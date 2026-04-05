@@ -13,5 +13,8 @@
   "copied": "Copied",
   "assistantTyping": "Assistant is typing…",
   "errorPrefix": "Something went wrong",
-  "emptyState": "Ask a question to get a technical answer. Toggle Hinglish for Hindi-style explanations with English engineering terms."
+  "emptyState": "Ask a question to get a technical answer. Toggle Hinglish for Hindi-style explanations with English engineering terms.",
+  "listen": "Listen",
+  "stopVoice": "Stop",
+  "voiceUnsupported": "Voice not supported in this browser"
 }

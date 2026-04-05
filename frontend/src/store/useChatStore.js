@@ -8,6 +8,10 @@ function initialUiLocale() {
 export const useChatStore = create((set) => ({
   messages: [],
   uiLocale: initialUiLocale(),
+  /** Index of assistant message currently playing TTS, or null */
+  activeSpeechMessageIndex: null,
+
+  setActiveSpeechMessageIndex: (index) => set({ activeSpeechMessageIndex: index }),
 
   setUiLocale: (locale) => {
     const next = locale === 'hinglish' ? 'hinglish' : 'en'

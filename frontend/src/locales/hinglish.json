@@ -13,5 +13,8 @@
   "copied": "Copy ho gaya",
   "assistantTyping": "Assistant likh raha hai…",
   "errorPrefix": "Kuch gadbad ho gayi",
-  "emptyState": "Sawal poochho — technical jawab milega. Hinglish par switch karke Hindi flow + English terms milein."
+  "emptyState": "Sawal poochho — technical jawab milega. Hinglish par switch karke Hindi flow + English terms milein.",
+  "listen": "Suno",
+  "stopVoice": "Roko",
+  "voiceUnsupported": "Is browser mein voice support nahi hai"
 }

@@ -32,11 +32,12 @@ export function ChatPage() {
     const mode = uiLocale === 'hinglish' ? 'hinglish' : 'english'
     try {
       const { answer } = await mutation.mutateAsync({ query, mode })
-      addMessage({ role: 'assistant', content: answer })
+      addMessage({ role: 'assistant', content: answer, replyMode: mode })
     } catch (err) {
       addMessage({
         role: 'assistant',
         content: `**${t('errorPrefix')}:** ${err?.message || 'Unknown error'}`,
+        replyMode: mode,
       })
     }
   }
@@ -53,7 +54,13 @@ export function ChatPage() {
               </p>
             )}
             {messages.map((msg, i) => (
-              <MessageBubble key={`${i}-${msg.role}`} role={msg.role} content={msg.content} />
+              <MessageBubble
+                key={`${i}-${msg.role}`}
+                messageIndex={msg.role === 'assistant' ? i : undefined}
+                replyMode={msg.role === 'assistant' ? msg.replyMode : undefined}
+                role={msg.role}
+                content={msg.content}
+              />
             ))}
             {mutation.isPending && <TypingIndicator />}
             <div ref={bottomRef} className="h-px w-full shrink-0" aria-hidden />
