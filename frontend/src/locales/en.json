@@ -1,0 +1,17 @@
+{
+  "appTitle": "Lab Assistant",
+  "subtitle": "English · Hybrid Hinglish",
+  "language": "Language",
+  "english": "English",
+  "hinglish": "Hinglish",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeToggle": "Toggle theme",
+  "inputPlaceholder": "Ask about the experiment…",
+  "send": "Send",
+  "copy": "Copy",
+  "copied": "Copied",
+  "assistantTyping": "Assistant is typing…",
+  "errorPrefix": "Something went wrong",
+  "emptyState": "Ask a question to get a technical answer. Toggle Hinglish for Hindi-style explanations with English engineering terms."
+}

@@ -1,0 +1,17 @@
+{
+  "appTitle": "Lab Assistant",
+  "subtitle": "English · Hybrid Hinglish",
+  "language": "Bhasha",
+  "english": "English",
+  "hinglish": "Hinglish",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeToggle": "Theme badlein",
+  "inputPlaceholder": "Experiment ke baare mein poochho…",
+  "send": "Bhejo",
+  "copy": "Copy",
+  "copied": "Copy ho gaya",
+  "assistantTyping": "Assistant likh raha hai…",
+  "errorPrefix": "Kuch gadbad ho gayi",
+  "emptyState": "Sawal poochho — technical jawab milega. Hinglish par switch karke Hindi flow + English terms milein."
+}
